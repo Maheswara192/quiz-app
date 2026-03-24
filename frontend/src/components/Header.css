@@ -1,0 +1,107 @@
+/* ── Global Header ────────────────────────── */
+.global-header {
+    width: 100%;
+    padding: 0 2.5rem;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background: #ffffff;
+    border-bottom: 1px solid var(--border, #e2e8f4);
+    box-shadow: 0 1px 8px rgba(79, 70, 229, 0.07);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    gap: 16px;
+    transition: opacity 0.2s ease;
+}
+
+.logo-container:hover {
+    opacity: 0.85;
+}
+
+.logo-img {
+    height: 56px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+    border-radius: 0;
+}
+
+.logo-text {
+    font-size: 1.45rem;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+    line-height: 1;
+    font-family: inherit;
+}
+
+.logo-text--dark {
+    color: #13a4ec;
+}
+
+.logo-text--blue {
+    color: #f26522;
+}
+
+/* ── Header Nav ───────────────────────────── */
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-left: auto;
+}
+
+.header-nav-link {
+    padding: 6px 16px;
+    border-radius: var(--radius-sm, 8px);
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-2, #475569);
+    text-decoration: none;
+    transition: background 0.18s, color 0.18s;
+    white-space: nowrap;
+    font-family: inherit;
+    position: relative;
+}
+
+.header-nav-link:hover {
+    background: #f1f5fd;
+    color: var(--primary, #4f46e5);
+}
+
+.header-nav-link--active {
+    color: var(--primary, #4f46e5);
+    background: #ede9fe;
+    font-weight: 700;
+}
+
+/* ── Logout Button ── */
+.header-logout-btn {
+    background: #fff1f2;
+    color: #e11d48;
+    border: 1px solid #fecaca;
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-left: 12px;
+    transition: all 0.2s ease;
+}
+
+.header-logout-btn:hover {
+    background: #ffe4e6;
+    border-color: #fca5a5;
+    color: #be123c;
+    transform: translateY(-1px);
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "_id": "69c21b7737b87c006c201027",
+    "grade": "Grade 10",
+    "__v": 0,
+    "schedule": [
+      {
+        "subject": "Hindi",
+        "teacher": "DEVENDER",
+        "_id": "69c21b773d00a6aa8b16f672"
+      },
+      {
+        "subject": "English",
+        "teacher": "PARVATHI",
+        "_id": "69c21b773d00a6aa8b16f673"
+      },
+      {
+        "subject": "Maths",
+        "teacher": "GEETHA",
+        "_id": "69c21b773d00a6aa8b16f674"
+      },
+      {
+        "subject": "Telugu",
+        "teacher": "MADHAVILATHA",
+        "_id": "69c21b773d00a6aa8b16f675"
+      },
+      {
+        "subject": "P.S",
+        "teacher": "GEETHA",
+        "_id": "69c21b773d00a6aa8b16f676"
+      },
+      {
+        "subject": "B.S",
+        "teacher": "HANUMANTH RAO",
+        "_id": "69c21b773d00a6aa8b16f677"
+      },
+      {
+        "subject": "ENG GRA",
+        "teacher": "SHASHI VARDHINI",
+        "_id": "69c21b773d00a6aa8b16f678"
+      },
+      {
+        "subject": "Hindi",
+        "teacher": "VIJAYALAKSHMI",
+        "_id": "69c21b773d00a6aa8b16f679"
+      }
+    ]
+  }
+]

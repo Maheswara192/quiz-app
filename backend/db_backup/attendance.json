@@ -1,0 +1,648 @@
+[
+  {
+    "_id": "69c2079637b87c006c201025",
+    "type": "Student",
+    "grade": "Kindergarten",
+    "__v": 0,
+    "createdAt": "2026-03-24T03:40:06.102Z",
+    "date": "2026-03-24T00:00:00.000Z",
+    "records": [
+      {
+        "name": "LYAGALA AYANSH",
+        "id": "01",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291168"
+      },
+      {
+        "name": "NAGADASU KRITHI SAHARSHA",
+        "id": "02",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291169"
+      },
+      {
+        "name": "PETER SUHAS",
+        "id": "03",
+        "status": "Absent",
+        "_id": "69c207a8ad2bf621ed29116a"
+      },
+      {
+        "name": "EMMADI KARTHIK",
+        "id": "04",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed29116b"
+      },
+      {
+        "name": "KUMBHAJADA VIGNESHWARI",
+        "id": "05",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed29116c"
+      },
+      {
+        "name": "MAPEPALLY SHRAVYA",
+        "id": "06",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed29116d"
+      },
+      {
+        "name": "NUNOLLU CHARANTEJ",
+        "id": "07",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed29116e"
+      },
+      {
+        "name": "GADDAM INDHU",
+        "id": "08",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed29116f"
+      },
+      {
+        "name": "JERIPOTHU VIGNA SRI",
+        "id": "09",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291170"
+      },
+      {
+        "name": "VINJAMURI NIDHI",
+        "id": "10",
+        "status": "Absent",
+        "_id": "69c207a8ad2bf621ed291171"
+      },
+      {
+        "name": "KANDUKURI LITHVIK",
+        "id": "11",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291172"
+      },
+      {
+        "name": "SENGASANI SAI VARSHINI",
+        "id": "12",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291173"
+      },
+      {
+        "name": "EMMULA SRI AYANSH",
+        "id": "13",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291174"
+      },
+      {
+        "name": "KONDAMUDI DONNY",
+        "id": "14",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291175"
+      },
+      {
+        "name": "PALURI NIVEDHASRI",
+        "id": "15",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291176"
+      },
+      {
+        "name": "PITTALA YUVANSH",
+        "id": "16",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291177"
+      },
+      {
+        "name": "ADIRALA PRUDHVIK",
+        "id": "17",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291178"
+      },
+      {
+        "name": "KATROTH MANVIK NAYAK",
+        "id": "18",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291179"
+      },
+      {
+        "name": "PERULI TEHASWINI",
+        "id": "19",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed29117a"
+      },
+      {
+        "name": "KATTHI CHAITRA",
+        "id": "20",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed29117b"
+      },
+      {
+        "name": "PAKKURTHI SIVA DURGA",
+        "id": "21",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed29117c"
+      },
+      {
+        "name": "MEDISETTI SRI SAI VENKAT",
+        "id": "22",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed29117d"
+      },
+      {
+        "name": "NALLABOTHULA KESHAV RAM",
+        "id": "23",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed29117e"
+      },
+      {
+        "name": "BANOTH KAUSHIK RAM",
+        "id": "24",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed29117f"
+      },
+      {
+        "name": "SANJEEVA YOHITH",
+        "id": "25",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291180"
+      },
+      {
+        "name": "SURAMPUDI POSA SREE PRADEEP",
+        "id": "26",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291181"
+      },
+      {
+        "name": "KESIMSETTI YASASWINI",
+        "id": "27",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291182"
+      },
+      {
+        "name": "POLEPONGU RESHMIKA",
+        "id": "28",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291183"
+      },
+      {
+        "name": "NIDADHAVOLU NAVYA DHANU SRI",
+        "id": "29",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291184"
+      },
+      {
+        "name": "PITTA KARTHIK",
+        "id": "30",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291185"
+      },
+      {
+        "name": "EMMADI NITYA SRI",
+        "id": "31",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291186"
+      },
+      {
+        "name": "VAJJA RISHVANTH",
+        "id": "32",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291187"
+      },
+      {
+        "name": "MUDAVATH NIHARIKA",
+        "id": "33",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291188"
+      },
+      {
+        "name": "GODULA ALEKHYA",
+        "id": "34",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291189"
+      },
+      {
+        "name": "DARAPU MADHURYA",
+        "id": "35",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed29118a"
+      },
+      {
+        "name": "T MOUNA BHARAGVA",
+        "id": "36",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed29118b"
+      },
+      {
+        "name": "A MOKSHITHA",
+        "id": "37",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed29118c"
+      },
+      {
+        "name": "SNIGDHA SAYANTIKA JENA",
+        "id": "38",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed29118d"
+      },
+      {
+        "name": "ANDUGULA JIVANSH",
+        "id": "39",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed29118e"
+      },
+      {
+        "name": "A VISHWANI",
+        "id": "40",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed29118f"
+      },
+      {
+        "name": "MANDALA HARSHA VARDHAN",
+        "id": "41",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291190"
+      },
+      {
+        "name": "BADUGU ARADHYA",
+        "id": "42",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291191"
+      },
+      {
+        "name": "CHEVVAKULA TEJASWI",
+        "id": "43",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291192"
+      },
+      {
+        "name": "TEJAVATH SHANVI",
+        "id": "44",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291193"
+      },
+      {
+        "name": "POLDAS JAYANTH RAJ",
+        "id": "45",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291194"
+      },
+      {
+        "name": "CHAKALI SUDHEER",
+        "id": "46",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291195"
+      },
+      {
+        "name": "M SUVARSHITH",
+        "id": "47",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291196"
+      },
+      {
+        "name": "KOPPULA CHAITHRAVI",
+        "id": "48",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291197"
+      },
+      {
+        "name": "C YUVANETH",
+        "id": "49",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291198"
+      },
+      {
+        "name": "R RISHI",
+        "id": "50",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed291199"
+      },
+      {
+        "name": "K ABHILASH",
+        "id": "51",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed29119a"
+      },
+      {
+        "name": "P CHARITHA SRI",
+        "id": "52",
+        "status": "Present",
+        "_id": "69c207a8ad2bf621ed29119b"
+      }
+    ],
+    "updatedAt": "2026-03-24T03:40:24.919Z"
+  },
+  {
+    "_id": "69c207b337b87c006c201026",
+    "type": "Student",
+    "grade": "Kindergarten",
+    "__v": 0,
+    "createdAt": "2026-03-24T03:40:35.389Z",
+    "date": "2026-03-10T00:00:00.000Z",
+    "records": [
+      {
+        "name": "LYAGALA AYANSH",
+        "id": "01",
+        "status": "Absent",
+        "_id": "69c207b3ad2bf621ed2911d2"
+      },
+      {
+        "name": "NAGADASU KRITHI SAHARSHA",
+        "id": "02",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911d3"
+      },
+      {
+        "name": "PETER SUHAS",
+        "id": "03",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911d4"
+      },
+      {
+        "name": "EMMADI KARTHIK",
+        "id": "04",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911d5"
+      },
+      {
+        "name": "KUMBHAJADA VIGNESHWARI",
+        "id": "05",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911d6"
+      },
+      {
+        "name": "MAPEPALLY SHRAVYA",
+        "id": "06",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911d7"
+      },
+      {
+        "name": "NUNOLLU CHARANTEJ",
+        "id": "07",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911d8"
+      },
+      {
+        "name": "GADDAM INDHU",
+        "id": "08",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911d9"
+      },
+      {
+        "name": "JERIPOTHU VIGNA SRI",
+        "id": "09",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911da"
+      },
+      {
+        "name": "VINJAMURI NIDHI",
+        "id": "10",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911db"
+      },
+      {
+        "name": "KANDUKURI LITHVIK",
+        "id": "11",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911dc"
+      },
+      {
+        "name": "SENGASANI SAI VARSHINI",
+        "id": "12",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911dd"
+      },
+      {
+        "name": "EMMULA SRI AYANSH",
+        "id": "13",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911de"
+      },
+      {
+        "name": "KONDAMUDI DONNY",
+        "id": "14",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911df"
+      },
+      {
+        "name": "PALURI NIVEDHASRI",
+        "id": "15",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911e0"
+      },
+      {
+        "name": "PITTALA YUVANSH",
+        "id": "16",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911e1"
+      },
+      {
+        "name": "ADIRALA PRUDHVIK",
+        "id": "17",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911e2"
+      },
+      {
+        "name": "KATROTH MANVIK NAYAK",
+        "id": "18",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911e3"
+      },
+      {
+        "name": "PERULI TEHASWINI",
+        "id": "19",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911e4"
+      },
+      {
+        "name": "KATTHI CHAITRA",
+        "id": "20",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911e5"
+      },
+      {
+        "name": "PAKKURTHI SIVA DURGA",
+        "id": "21",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911e6"
+      },
+      {
+        "name": "MEDISETTI SRI SAI VENKAT",
+        "id": "22",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911e7"
+      },
+      {
+        "name": "NALLABOTHULA KESHAV RAM",
+        "id": "23",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911e8"
+      },
+      {
+        "name": "BANOTH KAUSHIK RAM",
+        "id": "24",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911e9"
+      },
+      {
+        "name": "SANJEEVA YOHITH",
+        "id": "25",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911ea"
+      },
+      {
+        "name": "SURAMPUDI POSA SREE PRADEEP",
+        "id": "26",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911eb"
+      },
+      {
+        "name": "KESIMSETTI YASASWINI",
+        "id": "27",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911ec"
+      },
+      {
+        "name": "POLEPONGU RESHMIKA",
+        "id": "28",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911ed"
+      },
+      {
+        "name": "NIDADHAVOLU NAVYA DHANU SRI",
+        "id": "29",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911ee"
+      },
+      {
+        "name": "PITTA KARTHIK",
+        "id": "30",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911ef"
+      },
+      {
+        "name": "EMMADI NITYA SRI",
+        "id": "31",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911f0"
+      },
+      {
+        "name": "VAJJA RISHVANTH",
+        "id": "32",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911f1"
+      },
+      {
+        "name": "MUDAVATH NIHARIKA",
+        "id": "33",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911f2"
+      },
+      {
+        "name": "GODULA ALEKHYA",
+        "id": "34",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911f3"
+      },
+      {
+        "name": "DARAPU MADHURYA",
+        "id": "35",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911f4"
+      },
+      {
+        "name": "T MOUNA BHARAGVA",
+        "id": "36",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911f5"
+      },
+      {
+        "name": "A MOKSHITHA",
+        "id": "37",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911f6"
+      },
+      {
+        "name": "SNIGDHA SAYANTIKA JENA",
+        "id": "38",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911f7"
+      },
+      {
+        "name": "ANDUGULA JIVANSH",
+        "id": "39",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911f8"
+      },
+      {
+        "name": "A VISHWANI",
+        "id": "40",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911f9"
+      },
+      {
+        "name": "MANDALA HARSHA VARDHAN",
+        "id": "41",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911fa"
+      },
+      {
+        "name": "BADUGU ARADHYA",
+        "id": "42",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911fb"
+      },
+      {
+        "name": "CHEVVAKULA TEJASWI",
+        "id": "43",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911fc"
+      },
+      {
+        "name": "TEJAVATH SHANVI",
+        "id": "44",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911fd"
+      },
+      {
+        "name": "POLDAS JAYANTH RAJ",
+        "id": "45",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911fe"
+      },
+      {
+        "name": "CHAKALI SUDHEER",
+        "id": "46",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed2911ff"
+      },
+      {
+        "name": "M SUVARSHITH",
+        "id": "47",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed291200"
+      },
+      {
+        "name": "KOPPULA CHAITHRAVI",
+        "id": "48",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed291201"
+      },
+      {
+        "name": "C YUVANETH",
+        "id": "49",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed291202"
+      },
+      {
+        "name": "R RISHI",
+        "id": "50",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed291203"
+      },
+      {
+        "name": "K ABHILASH",
+        "id": "51",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed291204"
+      },
+      {
+        "name": "P CHARITHA SRI",
+        "id": "52",
+        "status": "Present",
+        "_id": "69c207b3ad2bf621ed291205"
+      }
+    ],
+    "updatedAt": "2026-03-24T03:40:35.389Z"
+  }
+]

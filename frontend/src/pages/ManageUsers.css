@@ -1,0 +1,257 @@
+/* ManageUsers Page Styles */
+
+.mu-page {
+    padding: 2.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: 'Inter', -apple-system, sans-serif;
+    color: #1e293b;
+    min-height: 80vh;
+}
+
+.mu-header {
+    margin-bottom: 2.5rem;
+}
+
+.mu-title {
+    font-size: 2.4rem;
+    color: #1a237e;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin-bottom: 0.3rem;
+}
+
+.mu-subtitle {
+    font-size: 1rem;
+    color: #64748b;
+}
+
+.mu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+.mu-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 10px 15px -3px rgba(0, 0, 0, 0.03);
+    border: 1px solid #f1f5f9;
+}
+
+.mu-card-title {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #1e293b;
+    margin-bottom: 1.8rem;
+    letter-spacing: -0.3px;
+}
+
+/* Form Styles */
+.mu-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.mu-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.mu-label {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #475569;
+}
+
+.mu-input, .mu-select {
+    padding: 0.85rem 1.1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 14px;
+    font-size: 1rem;
+    background: white;
+    transition: all 0.2s;
+    color: #1e293b;
+}
+
+.mu-input:focus, .mu-select:focus {
+    outline: none;
+    border-color: #3f51b5;
+    box-shadow: 0 0 0 4px rgba(63, 81, 181, 0.08);
+}
+
+.mu-submit-btn {
+    background: linear-gradient(135deg, #1a237e, #3f51b5);
+    color: white;
+    padding: 0.95rem;
+    border-radius: 14px;
+    border: none;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 0.8rem;
+    transition: all 0.2s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.06);
+}
+
+.mu-submit-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(63, 81, 181, 0.25);
+    filter: brightness(1.05);
+}
+
+/* Alerts */
+.mu-alert {
+    padding: 1rem 1.2rem;
+    border-radius: 14px;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+}
+
+.mu-alert--error {
+    background: #fff1f2;
+    color: #be123c;
+    border: 1px solid #fecaca;
+}
+
+.mu-alert--success {
+    background: #f0fdf4;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+}
+
+/* User List Styles */
+.mu-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.mu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.4rem;
+    background: #f8fafc;
+    border-radius: 16px;
+    border: 1px solid #f1f5f9;
+    transition: all 0.2s ease-out;
+}
+
+.mu-item:hover {
+    transform: translateX(5px);
+    border-color: #e2e8f0;
+    background: #f4f7fb;
+}
+
+.mu-item-info {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+}
+
+.mu-item-name {
+    font-weight: 600;
+    color: #1e293b;
+    font-size: 1.05rem;
+}
+
+.mu-item-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 8px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+}
+
+.mu-item-badge--admin {
+    background: #ede9fe;
+    color: #5b21b6;
+}
+
+.mu-item-badge--teacher {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.mu-item-actions {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.mu-edit-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 1.15rem;
+    padding: 0.5rem;
+    border-radius: 10px;
+    transition: background-color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mu-edit-btn:hover {
+    background: #e0f2fe;
+}
+
+.mu-delete-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 1.15rem;
+    padding: 0.5rem;
+    border-radius: 10px;
+    transition: background-color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mu-delete-btn:hover {
+    background: #ffe4e6;
+}
+
+.mu-form-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.8rem;
+}
+
+.mu-cancel-btn {
+    flex: 1;
+    background: #f1f5f9;
+    color: #475569;
+    padding: 0.95rem;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    text-align: center;
+}
+
+.mu-cancel-btn:hover {
+    background: #e2e8f0;
+}
+
+.mu-placeholder {
+    text-align: center;
+    padding: 4rem 2rem;
+    color: #64748b;
+    font-style: italic;
+    background: #f8fafc;
+    border-radius: 16px;
+    border: 2px dashed #e2e8f0;
+}

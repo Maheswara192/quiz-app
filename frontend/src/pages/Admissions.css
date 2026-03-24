@@ -1,0 +1,342 @@
+/* ── Admissions Page ──────────────────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+.adm-page {
+    min-height: calc(100vh - 72px);
+    background: linear-gradient(135deg, #f0f4ff 0%, #f8faff 60%, #fdf4ff 100%);
+    padding: 32px 24px 64px;
+    font-family: 'Inter', sans-serif;
+}
+
+/* ── Page Header ── */
+.adm-page-header {
+    max-width: 900px;
+    margin: 0 auto 32px;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.adm-back-btn {
+    padding: 8px 18px;
+    border-radius: 8px;
+    border: 1.5px solid #e2e8f4;
+    background: #fff;
+    color: #475569;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.18s;
+    white-space: nowrap;
+    margin-top: 4px;
+}
+
+.adm-back-btn:hover {
+    background: #ede9fe;
+    color: #4f46e5;
+    border-color: #c4b5fd;
+}
+
+.adm-page-title {
+    font-size: 2rem;
+    font-weight: 900;
+    color: #1e293b;
+    margin: 0 0 6px;
+    letter-spacing: -0.5px;
+}
+
+.adm-page-sub {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+
+.adm-required {
+    color: #ef4444;
+    margin-left: 2px;
+    font-weight: 700;
+}
+
+/* ── Form ── */
+.adm-form {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+/* ── Sections ── */
+.adm-section {
+    background: #fff;
+    border-radius: 16px;
+    border: 1.5px solid #e8e4fd;
+    box-shadow: 0 2px 16px rgba(79, 70, 229, 0.07);
+    overflow: hidden;
+}
+
+.adm-section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 28px;
+    background: linear-gradient(90deg, #ede9fe 0%, #f5f3ff 100%);
+    border-bottom: 1.5px solid #ddd6fe;
+}
+
+.adm-section-icon {
+    font-size: 1.4rem;
+}
+
+.adm-section-title {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: #4f46e5;
+    margin: 0;
+    letter-spacing: -0.2px;
+}
+
+.adm-section-body {
+    padding: 24px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ── Grids ── */
+.adm-grid {
+    display: grid;
+    gap: 20px;
+}
+
+.adm-grid--1 {
+    grid-template-columns: 1fr;
+}
+
+.adm-grid--2 {
+    grid-template-columns: 1fr 1fr;
+}
+
+.adm-grid--3 {
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+@media (max-width: 700px) {
+
+    .adm-grid--2,
+    .adm-grid--3 {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ── Fields ── */
+.adm-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.adm-label {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #374151;
+    letter-spacing: 0.1px;
+}
+
+.adm-input,
+.adm-select,
+.adm-textarea {
+    padding: 10px 14px;
+    border-radius: 9px;
+    border: 1.5px solid #d1d5db;
+    font-size: 0.92rem;
+    font-family: inherit;
+    color: #1e293b;
+    background: #f9fafb;
+    transition: border-color 0.18s, box-shadow 0.18s, background 0.18s;
+    outline: none;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.adm-input:focus,
+.adm-select:focus,
+.adm-textarea:focus {
+    border-color: #6366f1;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+.adm-input--err {
+    border-color: #ef4444 !important;
+    background: #fff5f5 !important;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1) !important;
+}
+
+.adm-select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236366f1' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    padding-right: 36px;
+    cursor: pointer;
+}
+
+.adm-textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.adm-error-msg {
+    font-size: 0.78rem;
+    color: #ef4444;
+    font-weight: 600;
+}
+
+/* ── Footer ── */
+.adm-form-footer {
+    background: #fff;
+    border-radius: 16px;
+    border: 1.5px solid #e8e4fd;
+    padding: 24px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    box-shadow: 0 2px 16px rgba(79, 70, 229, 0.07);
+}
+
+.adm-footer-note {
+    font-size: 0.82rem;
+    color: #64748b;
+    margin: 0;
+    max-width: 480px;
+}
+
+.adm-footer-actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+/* ── Buttons ── */
+.adm-btn {
+    padding: 11px 28px;
+    border-radius: 10px;
+    font-size: 0.93rem;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.2s;
+}
+
+.adm-btn--primary {
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    color: #fff;
+    border-color: #4f46e5;
+    box-shadow: 0 4px 14px rgba(79, 70, 229, 0.3);
+}
+
+.adm-btn--primary:hover {
+    background: linear-gradient(135deg, #4338ca, #6d28d9);
+    box-shadow: 0 6px 20px rgba(79, 70, 229, 0.4);
+    transform: translateY(-1px);
+}
+
+.adm-btn--ghost {
+    background: #f1f5fd;
+    color: #475569;
+    border-color: #e2e8f4;
+}
+
+.adm-btn--ghost:hover {
+    background: #ede9fe;
+    color: #4f46e5;
+    border-color: #c4b5fd;
+}
+
+/* ── Success Screen ── */
+.adm-success {
+    max-width: 600px;
+    margin: 80px auto;
+    background: #fff;
+    border-radius: 24px;
+    border: 2px solid #ddd6fe;
+    box-shadow: 0 8px 40px rgba(79, 70, 229, 0.12);
+    padding: 56px 48px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.adm-success-icon {
+    font-size: 4rem;
+    animation: adm-pop 0.5s ease;
+}
+
+@keyframes adm-pop {
+    0% {
+        transform: scale(0.4);
+        opacity: 0;
+    }
+
+    70% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.adm-success-title {
+    font-size: 2rem;
+    font-weight: 900;
+    color: #4f46e5;
+    margin: 0;
+}
+
+.adm-success-sub {
+    font-size: 1rem;
+    color: #64748b;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.adm-success-actions {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 8px;
+}
+
+/* ── Submit Error ── */
+.adm-submit-error {
+    background: #fef2f2;
+    border: 1.5px solid #fecaca;
+    color: #b91c1c;
+    padding: 12px 16px;
+    border-radius: 12px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    width: 100%;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-sizing: border-box;
+    animation: adm-shake 0.4s ease-in-out;
+}
+
+@keyframes adm-shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-4px); }
+    75% { transform: translateX(4px); }
+}

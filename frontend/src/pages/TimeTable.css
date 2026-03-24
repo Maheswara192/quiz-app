@@ -1,0 +1,447 @@
+/* ── TimeTable Page (Matching Screenshots) ──────────────────────────────── */
+.tt-page {
+    min-height: calc(100vh - 72px);
+    background: var(--bg);
+    display: flex;
+    flex-direction: column;
+}
+
+/* ── Top Header (Dummy) ── */
+.tt-top-header {
+    background: #fff;
+    padding: 16px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.tt-main-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #343a40;
+    margin: 0 0 4px;
+}
+
+.tt-main-sub {
+    font-size: 0.85rem;
+    color: #6c757d;
+    margin: 0;
+}
+
+.tt-top-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.tt-nav-btn {
+    background: #fff;
+    border: 1px solid #e9ecef;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #495057;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.tt-user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: 24px;
+}
+
+.tt-user-avatar {
+    width: 36px;
+    height: 36px;
+    background: #e9ecef;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+.tt-user-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.tt-user-name {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #212529;
+}
+
+.tt-user-role {
+    font-size: 0.75rem;
+    color: #6c757d;
+}
+
+.tt-logout-btn {
+    background: #0d6efd;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.tt-notif-btn {
+    background: #fff;
+    border: 1px solid #e9ecef;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    cursor: pointer;
+}
+
+/* ── Controls Row ── */
+.tt-controls-row {
+    padding: 24px 40px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tt-back-text-btn {
+    background: transparent;
+    border: none;
+    font-size: 0.9rem;
+    color: #495057;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.tt-controls-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.tt-tabs {
+    display: flex;
+    background: #fff;
+    border: 1px solid #e9ecef;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.tt-tab {
+    background: transparent;
+    border: none;
+    padding: 10px 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #6c757d;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.tt-tab--active {
+    background: #f8f9fa;
+    color: #0d6efd;
+    border-bottom: 2px solid #0d6efd;
+}
+
+.tt-select-compact {
+    padding: 10px 32px 10px 16px;
+    border: 1px solid #e9ecef;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #212529;
+    background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 6h8l-4 5z' fill='%236c757d'/%3E%3C/svg%3E") no-repeat right 10px center;
+    background-size: 12px;
+    appearance: none;
+    outline: none;
+    min-width: 120px;
+}
+
+/* ── Content Area ── */
+.tt-content-area {
+    padding: 0 40px 40px;
+    flex: 1;
+}
+
+/* Card Header */
+.tt-card-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.tt-icon-circle {
+    width: 48px;
+    height: 48px;
+    background: #e7f1ff;
+    color: #0d6efd;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.tt-card-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #212529;
+    margin: 0 0 4px;
+}
+
+.tt-card-sub {
+    font-size: 0.85rem;
+    color: #6c757d;
+    margin: 0;
+}
+
+/* Table Container */
+.tt-table-container {
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+    overflow: hidden;
+}
+
+.tt-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.tt-table th,
+.tt-table td {
+    padding: 16px 12px;
+    text-align: center;
+    border-right: 1px solid #f8f9fa;
+    border-bottom: 1px solid #f8f9fa;
+}
+
+.tt-table th:last-child,
+.tt-table td:last-child {
+    border-right: none;
+}
+
+.tt-table th {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #495057;
+    background: #fdfdfd;
+}
+
+.tt-th-time {
+    width: 140px;
+}
+
+.tt-day-badge {
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+}
+
+.tt-day-mon {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.tt-day-tue {
+    background: #cce5ff;
+    color: #004085;
+}
+
+.tt-day-wed {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.tt-day-thu {
+    background: #e2e3e5;
+    color: #383d41;
+}
+
+.tt-day-fri {
+    background: #d1ecf1;
+    color: #0c5460;
+}
+
+.tt-day-sat {
+    background: #d4edda;
+    color: #155724;
+}
+
+/* Table Body */
+.tt-td-time {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #212529;
+    background: #fdfdfd;
+}
+
+.tt-td-slot {
+    vertical-align: middle;
+}
+
+.tt-slot-subj {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #212529;
+    margin-bottom: 4px;
+}
+
+.tt-slot-teacher {
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #868e96;
+    text-transform: uppercase;
+}
+
+.tt-slot-empty {
+    color: #ced4da;
+}
+
+/* Break / Lunch Rows */
+.tt-tr-break td {
+    background: #e9ecef !important;
+}
+
+.tt-td-break-text {
+    font-style: italic;
+    color: #6c757d;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* Empty State */
+.tt-empty-state {
+    padding: 60px;
+    text-align: center;
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #e9ecef;
+    color: #6c757d;
+}
+
+/* ── Footer ── */
+.tt-footer {
+    text-align: center;
+    padding: 24px;
+    color: #6c757d;
+    font-size: 0.8rem;
+    margin-top: auto;
+}
+
+.tt-footer p {
+    margin: 0 0 8px;
+}
+
+.tt-footer-contact {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+/* Admin Actions */
+.tt-admin-actions {
+    display: flex;
+    gap: 0.8rem;
+    align-items: center;
+}
+
+.tt-action-btn {
+    padding: 0.6rem 1.2rem;
+    border-radius: 10px;
+    border: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.tt-btn-edit {
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid #e2e8f0;
+}
+
+.tt-btn-edit:hover {
+    background: #e2e8f0;
+}
+
+.tt-btn-save {
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: white;
+    box-shadow: 0 4px 6px rgba(16, 185, 129, 0.2);
+}
+
+.tt-btn-save:hover {
+    filter: brightness(1.05);
+    transform: translateY(-1px);
+}
+
+.tt-btn-cancel {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.tt-btn-cancel:hover {
+    background: #fecaca;
+}
+
+/* Edit Form inside cells */
+.tt-slot-edit-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    width: 100%;
+}
+
+.tt-edit-select {
+    width: 100%;
+    padding: 0.35rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    background: white;
+    color: #1e293b;
+    cursor: pointer;
+}
+
+.tt-edit-select:focus {
+    outline: none;
+    border-color: #3b82f6;
+}
+
+/* Alerts */
+.tt-alert {
+    padding: 1rem;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+    width: 100%;
+}
+
+.tt-alert--success {
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+}
+
+.tt-alert--error {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}

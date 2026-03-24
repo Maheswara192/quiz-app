@@ -1,0 +1,128 @@
+[
+  {
+    "_id": "69c0db7ca0b4c58b298f6ebc",
+    "username": "admin",
+    "password": "$2b$10$XbHLQQPQo/VvqiFqo241xubeoTn27khINOa2DBaeMkCOtsT2X4STu",
+    "role": "Admin",
+    "createdAt": "2026-03-23T06:19:40.118Z",
+    "updatedAt": "2026-03-23T06:19:40.118Z",
+    "__v": 0
+  },
+  {
+    "_id": "69c10707d25aaa598587101a",
+    "username": "teacher",
+    "password": "$2b$10$wAabhWcSFF/ZT8q5ys.xre0iku6UFTTXnw1lbtw2icwekOEcXKpFu",
+    "role": "Teacher",
+    "createdAt": "2026-03-23T09:25:27.353Z",
+    "updatedAt": "2026-03-23T09:25:27.353Z",
+    "__v": 0
+  },
+  {
+    "_id": "69c20cc5abc8e0418363e4d5",
+    "username": "devender",
+    "password": "$2b$10$xHwGNpRbJhCkGfkE.4DXh.B8Q1rFziM3QOY/GjK.nOzc//AWMQtgi",
+    "role": "Teacher",
+    "createdAt": "2026-03-24T04:02:13.023Z",
+    "updatedAt": "2026-03-24T04:02:13.023Z",
+    "__v": 0
+  },
+  {
+    "_id": "69c20cc5abc8e0418363e4d8",
+    "username": "gsirisha",
+    "password": "$2b$10$OGC3GBPOfmGRvnFKNXbhUug2LvMZt7T2C6xJRAW0aCiHeC8kkfcmW",
+    "role": "Teacher",
+    "createdAt": "2026-03-24T04:02:13.149Z",
+    "updatedAt": "2026-03-24T04:02:13.149Z",
+    "__v": 0
+  },
+  {
+    "_id": "69c20cc5abc8e0418363e4db",
+    "username": "geetha",
+    "password": "$2b$10$YrZZrCp5mZsoe7SvmsqSteEu/6NuArc8bfYPFLEizQsgl22Wfu84W",
+    "role": "Teacher",
+    "createdAt": "2026-03-24T04:02:13.254Z",
+    "updatedAt": "2026-03-24T04:02:13.254Z",
+    "__v": 0
+  },
+  {
+    "_id": "69c20cc5abc8e0418363e4de",
+    "username": "hanumanthrao",
+    "password": "$2b$10$2R9oEro/JQBRC1GTCQiIUeoQxWgYST0g/vwrtfZ8/QlcdC9LA/NkW",
+    "role": "Teacher",
+    "createdAt": "2026-03-24T04:02:13.357Z",
+    "updatedAt": "2026-03-24T04:02:13.357Z",
+    "__v": 0
+  },
+  {
+    "_id": "69c20cc5abc8e0418363e4e1",
+    "username": "hurunnisa",
+    "password": "$2b$10$99ckpSIFFIQpZgQKiP8Ks.XqhONjyQz/LXXAFSYm5lZROlYOyTpAG",
+    "role": "Teacher",
+    "createdAt": "2026-03-24T04:02:13.463Z",
+    "updatedAt": "2026-03-24T04:02:13.463Z",
+    "__v": 0
+  },
+  {
+    "_id": "69c20cc5abc8e0418363e4e4",
+    "username": "madhavilatha",
+    "password": "$2b$10$4oY8l1dXah/YMiHzpSejIOcO7V8xSuUbtS7AkRt.795LGFVGgrhBG",
+    "role": "Teacher",
+    "createdAt": "2026-03-24T04:02:13.568Z",
+    "updatedAt": "2026-03-24T04:02:13.568Z",
+    "__v": 0
+  },
+  {
+    "_id": "69c20cc5abc8e0418363e4e7",
+    "username": "paravathi",
+    "password": "$2b$10$Z3sD2ZOAdwg8LZlDopp.6eMrc91PY2DgvcAk1.JYs4xj/QKIF..J2",
+    "role": "Teacher",
+    "createdAt": "2026-03-24T04:02:13.669Z",
+    "updatedAt": "2026-03-24T04:02:13.669Z",
+    "__v": 0
+  },
+  {
+    "_id": "69c20cc5abc8e0418363e4ea",
+    "username": "prabhavathi",
+    "password": "$2b$10$FfQa0NLn3jOXhW.gXBB89uDK9pRBm0JeTN2XydLiidEy7UDUw0Ofe",
+    "role": "Teacher",
+    "createdAt": "2026-03-24T04:02:13.775Z",
+    "updatedAt": "2026-03-24T04:02:13.775Z",
+    "__v": 0
+  },
+  {
+    "_id": "69c20cc5abc8e0418363e4ed",
+    "username": "shankaramma",
+    "password": "$2b$10$BADLXqe39Xqg3OftIq8fouwbO4E/ZHxi8mu4Fb.0pGjDyHMyE63Ey",
+    "role": "Teacher",
+    "createdAt": "2026-03-24T04:02:13.882Z",
+    "updatedAt": "2026-03-24T04:02:13.882Z",
+    "__v": 0
+  },
+  {
+    "_id": "69c20cc5abc8e0418363e4f0",
+    "username": "shashikala",
+    "password": "$2b$10$ZO.Up3qexV0a0Caz0zCr5ujy.4gnWYttmWJpAMjyqV7VHRKOuvK32",
+    "role": "Teacher",
+    "createdAt": "2026-03-24T04:02:13.986Z",
+    "updatedAt": "2026-03-24T04:02:13.986Z",
+    "__v": 0
+  },
+  {
+    "_id": "69c20cc6abc8e0418363e4f3",
+    "username": "vijayalakshmi",
+    "password": "$2b$10$KilSdRWuV17LEkHq0PnI7eYbCUYw4Zj1jwmCv0osCi3KND.NZ3o1u",
+    "role": "Teacher",
+    "createdAt": "2026-03-24T04:02:14.089Z",
+    "updatedAt": "2026-03-24T04:02:14.089Z",
+    "__v": 0
+  },
+  {
+    "_id": "69c20cc6abc8e0418363e4f6",
+    "username": "vineela",
+    "password": "$2b$10$tmgMOdB6DttTioBOw06qg.perGJhkDxQOmfT/eG14ZNm8sKa27OQ6",
+    "role": "Teacher",
+    "createdAt": "2026-03-24T04:02:14.192Z",
+    "updatedAt": "2026-03-24T04:02:14.192Z",
+    "__v": 0
+  }
+]

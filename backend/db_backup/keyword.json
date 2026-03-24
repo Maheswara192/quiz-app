@@ -1,0 +1,842 @@
+[
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221ec",
+    "word": "Concave Mirror",
+    "explanation": "A spherical mirror with its reflecting surface curved inwards, often used to converge light.",
+    "createdAt": "2026-03-16T07:19:37.341Z",
+    "updatedAt": "2026-03-16T07:44:01.439Z",
+    "id": "69b7af09c73fed5b456370a1"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221ec",
+    "word": "Convex Mirror",
+    "explanation": "A spherical mirror with its reflecting surface curved outwards, used mainly for safe rear-view vision.",
+    "createdAt": "2026-03-16T07:19:37.344Z",
+    "updatedAt": "2026-03-16T07:44:01.451Z",
+    "id": "69b7af09c73fed5b456370a3"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221ec",
+    "word": "Focal Length",
+    "explanation": "The distance between the pole and the principal focus of a mirror or lens.",
+    "createdAt": "2026-03-16T07:19:37.345Z",
+    "updatedAt": "2026-03-16T07:44:01.452Z",
+    "id": "69b7af09c73fed5b456370a5"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221ec",
+    "word": "Radius of Curvature",
+    "explanation": "The radius of the sphere of which the reflecting surface of a spherical mirror forms a part.",
+    "createdAt": "2026-03-16T07:19:37.346Z",
+    "updatedAt": "2026-03-16T07:44:01.453Z",
+    "id": "69b7af09c73fed5b456370a7"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221ec",
+    "word": "Magnification",
+    "explanation": "The ratio of the height of the image to the height of the object, showing size change.",
+    "createdAt": "2026-03-16T07:19:37.347Z",
+    "updatedAt": "2026-03-16T07:44:01.455Z",
+    "id": "69b7af09c73fed5b456370a9"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221ec",
+    "word": "Principal Axis",
+    "explanation": "An imaginary straight line passing through the center of curvature and the pole of a mirror.",
+    "createdAt": "2026-03-16T07:19:37.347Z",
+    "updatedAt": "2026-03-16T07:44:01.456Z",
+    "id": "69b7af09c73fed5b456370ab"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221ec",
+    "word": "Real Image",
+    "explanation": "An image formed when light rays meet directly at a point; it can be projected on a screen.",
+    "createdAt": "2026-03-16T07:19:37.348Z",
+    "updatedAt": "2026-03-16T07:44:01.458Z",
+    "id": "69b7af09c73fed5b456370ad"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221ec",
+    "word": "Virtual Image",
+    "explanation": "An image formed when light rays appear to meet at a point but do not actually meet; cannot be screen projected.",
+    "createdAt": "2026-03-16T07:19:37.349Z",
+    "updatedAt": "2026-03-16T07:44:01.460Z",
+    "id": "69b7af09c73fed5b456370af"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221ee",
+    "word": "Reactants",
+    "explanation": "Substances that take part and undergo change in a chemical reaction.",
+    "createdAt": "2026-03-16T07:19:37.350Z",
+    "updatedAt": "2026-03-16T07:44:01.461Z",
+    "id": "69b7af09c73fed5b456370b1"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221ee",
+    "word": "Products",
+    "explanation": "The output substances that are produced or formed at the end of a chemical reaction.",
+    "createdAt": "2026-03-16T07:19:37.351Z",
+    "updatedAt": "2026-03-16T07:44:01.463Z",
+    "id": "69b7af09c73fed5b456370b3"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221ee",
+    "word": "Balanced Equation",
+    "explanation": "A chemical equation where the number of atoms of each element is equal on both sides.",
+    "createdAt": "2026-03-16T07:19:37.352Z",
+    "updatedAt": "2026-03-16T07:44:01.464Z",
+    "id": "69b7af09c73fed5b456370b5"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221ee",
+    "word": "Combination Reaction",
+    "explanation": "A reaction in which two or more substances combine to form a single product.",
+    "createdAt": "2026-03-16T07:19:37.352Z",
+    "updatedAt": "2026-03-16T07:44:01.465Z",
+    "id": "69b7af09c73fed5b456370b7"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221ee",
+    "word": "Decomposition Reaction",
+    "explanation": "A reaction where a single substance breaks down into two or more simpler substances.",
+    "createdAt": "2026-03-16T07:19:37.353Z",
+    "updatedAt": "2026-03-16T07:44:01.466Z",
+    "id": "69b7af09c73fed5b456370b9"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221ee",
+    "word": "Displacement Reaction",
+    "explanation": "A reaction where a higher reactive element displaces a lower reactive element from its compound.",
+    "createdAt": "2026-03-16T07:19:37.353Z",
+    "updatedAt": "2026-03-16T07:44:01.468Z",
+    "id": "69b7af09c73fed5b456370bb"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221ee",
+    "word": "Exothermic Reaction",
+    "explanation": "A chemical reaction that releases energy, usually in the form of heat or light.",
+    "createdAt": "2026-03-16T07:19:37.354Z",
+    "updatedAt": "2026-03-16T07:44:01.469Z",
+    "id": "69b7af09c73fed5b456370bd"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221ee",
+    "word": "Endothermic Reaction",
+    "explanation": "A chemical reaction that absorbs energy, cooling its immediate surroundings.",
+    "createdAt": "2026-03-16T07:19:37.354Z",
+    "updatedAt": "2026-03-16T07:44:01.470Z",
+    "id": "69b7af09c73fed5b456370bf"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f0",
+    "word": "pH Scale",
+    "explanation": "A scale ranging from 0 to 14 used to measure how acidic or basic a substance is.",
+    "createdAt": "2026-03-16T07:19:37.355Z",
+    "updatedAt": "2026-03-16T07:44:01.471Z",
+    "id": "69b7af09c73fed5b456370c1"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f0",
+    "word": "Litmus Paper",
+    "explanation": "A pH indicator paper made from lichen that turns red in acids and blue in bases.",
+    "createdAt": "2026-03-16T07:19:37.355Z",
+    "updatedAt": "2026-03-16T07:44:01.472Z",
+    "id": "69b7af09c73fed5b456370c3"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f0",
+    "word": "Neutralization",
+    "explanation": "A chemical reaction where an acid and a base react to form salt and water.",
+    "createdAt": "2026-03-16T07:19:37.356Z",
+    "updatedAt": "2026-03-16T07:44:01.473Z",
+    "id": "69b7af09c73fed5b456370c5"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f0",
+    "word": "Strong Acid",
+    "explanation": "An acid that dissociates completely in water to release a high amount of hydrogen ions (H+).",
+    "createdAt": "2026-03-16T07:19:37.357Z",
+    "updatedAt": "2026-03-16T07:44:01.474Z",
+    "id": "69b7af09c73fed5b456370c7"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f0",
+    "word": "Strong Base",
+    "explanation": "A base that dissociates completely in water to release a high amount of hydroxide ions (OH-).",
+    "createdAt": "2026-03-16T07:19:37.357Z",
+    "updatedAt": "2026-03-16T07:44:01.474Z",
+    "id": "69b7af09c73fed5b456370c9"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f0",
+    "word": "Sodium Hydroxide",
+    "explanation": "A strong, caustic base with formula NaOH, highly useful in manufacturing soaps and paper.",
+    "createdAt": "2026-03-16T07:19:37.358Z",
+    "updatedAt": "2026-03-16T07:44:01.476Z",
+    "id": "69b7af09c73fed5b456370cb"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f0",
+    "word": "Indicators",
+    "explanation": "Substances that change color as the pH of a solution changes.",
+    "createdAt": "2026-03-16T07:19:37.358Z",
+    "updatedAt": "2026-03-16T07:44:01.477Z",
+    "id": "69b7af09c73fed5b456370cd"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f0",
+    "word": "Salts",
+    "explanation": "Ionic compounds made of a cation from a base and an anion from an acid.",
+    "createdAt": "2026-03-16T07:19:37.359Z",
+    "updatedAt": "2026-03-16T07:44:01.479Z",
+    "id": "69b7af09c73fed5b456370cf"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f2",
+    "word": "Snell's Law",
+    "explanation": "A law stating that the ratio of the sine of the angle of incidence to the angle of refraction is constant.",
+    "createdAt": "2026-03-16T07:19:37.359Z",
+    "updatedAt": "2026-03-16T07:44:01.480Z",
+    "id": "69b7af09c73fed5b456370d1"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f2",
+    "word": "Refractive Index",
+    "explanation": "The ratio of the speed of light in a vacuum to the speed of light in a second medium.",
+    "createdAt": "2026-03-16T07:19:37.360Z",
+    "updatedAt": "2026-03-16T07:44:01.481Z",
+    "id": "69b7af09c73fed5b456370d3"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f2",
+    "word": "Convex Lens",
+    "explanation": "A lens which is thicker at the center and thinner at edges, capable of converging light.",
+    "createdAt": "2026-03-16T07:19:37.360Z",
+    "updatedAt": "2026-03-16T07:44:01.481Z",
+    "id": "69b7af09c73fed5b456370d5"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f2",
+    "word": "Concave Lens",
+    "explanation": "A lens which is thinner at the center and thicker at edges, capable of diverging light.",
+    "createdAt": "2026-03-16T07:19:37.361Z",
+    "updatedAt": "2026-03-16T07:44:01.482Z",
+    "id": "69b7af09c73fed5b456370d7"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f2",
+    "word": "Optical Center",
+    "explanation": "The geometric center point of a lens through which light passes undeviated.",
+    "createdAt": "2026-03-16T07:19:37.362Z",
+    "updatedAt": "2026-03-16T07:44:01.483Z",
+    "id": "69b7af09c73fed5b456370d9"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f2",
+    "word": "Principal Focus",
+    "explanation": "The point on the principal axis where rays parallel to the axis meet or appear to meet after passing.",
+    "createdAt": "2026-03-16T07:19:37.362Z",
+    "updatedAt": "2026-03-16T07:44:01.484Z",
+    "id": "69b7af09c73fed5b456370db"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f2",
+    "word": "Lens Formula",
+    "explanation": "A mathematical relation between focal length (f), object distance (u), and image distance (v): 1/f = 1/v - 1/u.",
+    "createdAt": "2026-03-16T07:19:37.363Z",
+    "updatedAt": "2026-03-16T07:44:01.485Z",
+    "id": "69b7af09c73fed5b456370dd"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f2",
+    "word": "Total Internal Reflection",
+    "explanation": "The complete reflection of a ray of light within a dense medium back into it, when hitting a boundary at a high angle.",
+    "createdAt": "2026-03-16T07:19:37.363Z",
+    "updatedAt": "2026-03-16T07:44:01.485Z",
+    "id": "69b7af09c73fed5b456370df"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f4",
+    "word": "Myopia",
+    "explanation": "Near-sightedness; a condition where nearby objects are clear but distant objects are blurry.",
+    "createdAt": "2026-03-16T07:19:37.364Z",
+    "updatedAt": "2026-03-16T07:44:01.487Z",
+    "id": "69b7af09c73fed5b456370e1"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f4",
+    "word": "Hypermetropia",
+    "explanation": "Far-sightedness; a condition where distant objects are clear but nearby objects are blurry.",
+    "createdAt": "2026-03-16T07:19:37.366Z",
+    "updatedAt": "2026-03-16T07:44:01.487Z",
+    "id": "69b7af09c73fed5b456370e3"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f4",
+    "word": "Presbyopia",
+    "explanation": "An age-related condition where the eye loses its ability to focus on nearby objects.",
+    "createdAt": "2026-03-16T07:19:37.367Z",
+    "updatedAt": "2026-03-16T07:44:01.488Z",
+    "id": "69b7af09c73fed5b456370e5"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f4",
+    "word": "Power of Accommodation",
+    "explanation": "The ability of the eye lens to adjust its focal length using ciliary muscles.",
+    "createdAt": "2026-03-16T07:19:37.368Z",
+    "updatedAt": "2026-03-16T07:44:01.489Z",
+    "id": "69b7af09c73fed5b456370e7"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f4",
+    "word": "Dispersion",
+    "explanation": "The splitting of white light into its constituent seven colors as it passes through a prism.",
+    "createdAt": "2026-03-16T07:19:37.368Z",
+    "updatedAt": "2026-03-16T07:44:01.489Z",
+    "id": "69b7af09c73fed5b456370e9"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f4",
+    "word": "Spectrum",
+    "explanation": "The band of colors formed due to the dispersion of white light.",
+    "createdAt": "2026-03-16T07:19:37.369Z",
+    "updatedAt": "2026-03-16T07:44:01.490Z",
+    "id": "69b7af09c73fed5b456370eb"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f4",
+    "word": "Scattering of Light",
+    "explanation": "The deflecting or spreading and bending of light rays by particles in its path.",
+    "createdAt": "2026-03-16T07:19:37.369Z",
+    "updatedAt": "2026-03-16T07:44:01.491Z",
+    "id": "69b7af09c73fed5b456370ed"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f4",
+    "word": "Tyndall Effect",
+    "explanation": "The scattering of a beam of light by medium particles in a colloid or suspension.",
+    "createdAt": "2026-03-16T07:19:37.370Z",
+    "updatedAt": "2026-03-16T07:44:01.491Z",
+    "id": "69b7af09c73fed5b456370ef"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f6",
+    "word": "Quantum Numbers",
+    "explanation": "A set of four numbers used to describe the energy level and behavior of an electron in an atom.",
+    "createdAt": "2026-03-16T07:19:37.370Z",
+    "updatedAt": "2026-03-16T07:44:01.492Z",
+    "id": "69b7af09c73fed5b456370f1"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f6",
+    "word": "Electron Configuration",
+    "explanation": "The arrangement or distribution of electrons in the orbitals around an atomic nucleus.",
+    "createdAt": "2026-03-16T07:19:37.371Z",
+    "updatedAt": "2026-03-16T07:44:01.493Z",
+    "id": "69b7af09c73fed5b456370f3"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f6",
+    "word": "Bohr Model",
+    "explanation": "An atomic model where electrons travel in circular, stationary orbits of fixed energy around the nucleus.",
+    "createdAt": "2026-03-16T07:19:37.372Z",
+    "updatedAt": "2026-03-16T07:44:01.494Z",
+    "id": "69b7af09c73fed5b456370f5"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f6",
+    "word": "Orbitals",
+    "explanation": "Regions around an atomic nucleus where there is high probability of finding an electron.",
+    "createdAt": "2026-03-16T07:19:37.372Z",
+    "updatedAt": "2026-03-16T07:44:01.495Z",
+    "id": "69b7af09c73fed5b456370f7"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f6",
+    "word": "Valence Electrons",
+    "explanation": "Electrons located in the outermost shell or orbit of an atom.",
+    "createdAt": "2026-03-16T07:19:37.373Z",
+    "updatedAt": "2026-03-16T07:44:01.496Z",
+    "id": "69b7af09c73fed5b456370f9"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f6",
+    "word": "Pauli's Exclusion Principle",
+    "explanation": "The rule that no two electrons in an atom can have the same set of four quantum numbers.",
+    "createdAt": "2026-03-16T07:19:37.373Z",
+    "updatedAt": "2026-03-16T07:44:01.496Z",
+    "id": "69b7af09c73fed5b456370fb"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f6",
+    "word": "Hund's Rule",
+    "explanation": "A rule stating that single electron filling of subshell orbitals occurs before pairing up.",
+    "createdAt": "2026-03-16T07:19:37.374Z",
+    "updatedAt": "2026-03-16T07:44:01.497Z",
+    "id": "69b7af09c73fed5b456370fd"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f6",
+    "word": "Aufbau Principle",
+    "explanation": "The rule that electrons occupy the lowest energy orbitals available before filling higher ones.",
+    "createdAt": "2026-03-16T07:19:37.375Z",
+    "updatedAt": "2026-03-16T07:44:01.498Z",
+    "id": "69b7af09c73fed5b456370ff"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f8",
+    "word": "Atomic Radius",
+    "explanation": "The distance from the center of the nucleus to the outermost shell of an atom.",
+    "createdAt": "2026-03-16T07:19:37.375Z",
+    "updatedAt": "2026-03-16T07:44:01.499Z",
+    "id": "69b7af09c73fed5b45637101"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f8",
+    "word": "Electronegativity",
+    "explanation": "The measure of tendency of an atom to attract a bonding pair of electrons.",
+    "createdAt": "2026-03-16T07:19:37.376Z",
+    "updatedAt": "2026-03-16T07:44:01.500Z",
+    "id": "69b7af09c73fed5b45637103"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f8",
+    "word": "Ionization Energy",
+    "explanation": "The minimum amount of energy required to remove the most loosely bound electron from an atom.",
+    "createdAt": "2026-03-16T07:19:37.377Z",
+    "updatedAt": "2026-03-16T07:44:01.501Z",
+    "id": "69b7af09c73fed5b45637105"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f8",
+    "word": "Periods",
+    "explanation": "Horizontal rows in the periodic table representing increasing atomic numbers.",
+    "createdAt": "2026-03-16T07:19:37.377Z",
+    "updatedAt": "2026-03-16T07:44:01.502Z",
+    "id": "69b7af09c73fed5b45637107"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f8",
+    "word": "Groups",
+    "explanation": "Vertical columns in the periodic table containing elements with similar chemical behaviors.",
+    "createdAt": "2026-03-16T07:19:37.378Z",
+    "updatedAt": "2026-03-16T07:44:01.502Z",
+    "id": "69b7af09c73fed5b45637109"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f8",
+    "word": "Valency",
+    "explanation": "The combining capacity of an atom based on electrons it can lose, gain, or share.",
+    "createdAt": "2026-03-16T07:19:37.379Z",
+    "updatedAt": "2026-03-16T07:44:01.503Z",
+    "id": "69b7af09c73fed5b4563710b"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f8",
+    "word": "Mendeleev",
+    "explanation": "The scientist who created the first widely used periodic table ordered by atomic masses.",
+    "createdAt": "2026-03-16T07:19:37.379Z",
+    "updatedAt": "2026-03-16T07:44:01.504Z",
+    "id": "69b7af09c73fed5b4563710d"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221f8",
+    "word": "Modern Periodic Law",
+    "explanation": "The law that properties of elements are periodic functions of their atomic numbers.",
+    "createdAt": "2026-03-16T07:19:37.380Z",
+    "updatedAt": "2026-03-16T07:44:01.505Z",
+    "id": "69b7af09c73fed5b4563710f"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fa",
+    "word": "Ionic Bond",
+    "explanation": "A chemical bond formed by the complete transfer of electrons from one atom to another.",
+    "createdAt": "2026-03-16T07:19:37.381Z",
+    "updatedAt": "2026-03-16T07:44:01.505Z",
+    "id": "69b7af09c73fed5b45637111"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fa",
+    "word": "Covalent Bond",
+    "explanation": "A chemical bond formed by the sharing of one or more electron pairs between atoms.",
+    "createdAt": "2026-03-16T07:19:37.382Z",
+    "updatedAt": "2026-03-16T07:44:01.506Z",
+    "id": "69b7af09c73fed5b45637113"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fa",
+    "word": "Octet Rule",
+    "explanation": "The rule that atoms lose, gain, or share electrons to achieve 8 electrons in their outer shell.",
+    "createdAt": "2026-03-16T07:19:37.382Z",
+    "updatedAt": "2026-03-16T07:44:01.507Z",
+    "id": "69b7af09c73fed5b45637115"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fa",
+    "word": "Lewis Dot Structure",
+    "explanation": "Diagrams that show the bonding between atoms and lone pairs of electrons in subshells.",
+    "createdAt": "2026-03-16T07:19:37.383Z",
+    "updatedAt": "2026-03-16T07:44:01.508Z",
+    "id": "69b7af09c73fed5b45637117"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fa",
+    "word": "VSEPR Theory",
+    "explanation": "A theory used to predict the geometry or shape of individual molecules by repulsion values.",
+    "createdAt": "2026-03-16T07:19:37.383Z",
+    "updatedAt": "2026-03-16T07:44:01.509Z",
+    "id": "69b7af09c73fed5b45637119"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fa",
+    "word": "Hybridization",
+    "explanation": "The mixing of atomic orbitals of same atom to form equivalent new hybrid orbitals.",
+    "createdAt": "2026-03-16T07:19:37.384Z",
+    "updatedAt": "2026-03-16T07:44:01.510Z",
+    "id": "69b7af09c73fed5b4563711b"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fa",
+    "word": "Single Bond",
+    "explanation": "A covalent bond in which one pair of electrons is shared between two atoms.",
+    "createdAt": "2026-03-16T07:19:37.384Z",
+    "updatedAt": "2026-03-16T07:44:01.511Z",
+    "id": "69b7af09c73fed5b4563711d"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fa",
+    "word": "Double Bond",
+    "explanation": "A covalent bond involving the sharing of two pairs of electrons between two atoms.",
+    "createdAt": "2026-03-16T07:19:37.385Z",
+    "updatedAt": "2026-03-16T07:44:01.512Z",
+    "id": "69b7af09c73fed5b4563711f"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fc",
+    "word": "Ohm's Law",
+    "explanation": "States that the current through a conductor is directly proportional to voltage across it.",
+    "createdAt": "2026-03-16T07:19:37.386Z",
+    "updatedAt": "2026-03-16T07:44:01.513Z",
+    "id": "69b7af09c73fed5b45637121"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fc",
+    "word": "Resistance",
+    "explanation": "The opposition that a substance offers to the flow of electric current.",
+    "createdAt": "2026-03-16T07:19:37.386Z",
+    "updatedAt": "2026-03-16T07:44:01.514Z",
+    "id": "69b7af09c73fed5b45637123"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fc",
+    "word": "Resistivity",
+    "explanation": "A fundamental property of a material to resist the flow of electric current independently of its shape.",
+    "createdAt": "2026-03-16T07:19:37.387Z",
+    "updatedAt": "2026-03-16T07:44:01.514Z",
+    "id": "69b7af09c73fed5b45637125"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fc",
+    "word": "Potential Difference",
+    "explanation": "The work done in moving a unit positive charge from one point to another; voltage.",
+    "createdAt": "2026-03-16T07:19:37.387Z",
+    "updatedAt": "2026-03-16T07:44:01.516Z",
+    "id": "69b7af09c73fed5b45637127"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fc",
+    "word": "Series Circuit",
+    "explanation": "A circuit in which components are connected in a single continuous loop or path.",
+    "createdAt": "2026-03-16T07:19:37.388Z",
+    "updatedAt": "2026-03-16T07:44:01.517Z",
+    "id": "69b7af09c73fed5b45637129"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fc",
+    "word": "Parallel Circuit",
+    "explanation": "A circuit with multiple paths for the electrical current to flow across.",
+    "createdAt": "2026-03-16T07:19:37.388Z",
+    "updatedAt": "2026-03-16T07:44:01.517Z",
+    "id": "69b7af09c73fed5b4563712b"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fc",
+    "word": "Electric Power",
+    "explanation": "The rate at which electrical energy is consumed or dissipated in a circuit.",
+    "createdAt": "2026-03-16T07:19:37.389Z",
+    "updatedAt": "2026-03-16T07:44:01.518Z",
+    "id": "69b7af09c73fed5b4563712d"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fc",
+    "word": "Joule's Law",
+    "explanation": "States that heat produced in a resistor is proportional to the square of current and total time.",
+    "createdAt": "2026-03-16T07:19:37.390Z",
+    "updatedAt": "2026-03-16T07:44:01.519Z",
+    "id": "69b7af09c73fed5b4563712f"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fe",
+    "word": "Magnetic Field",
+    "explanation": "A region around a magnetic material or moving charge where magnetism force acts.",
+    "createdAt": "2026-03-16T07:19:37.390Z",
+    "updatedAt": "2026-03-16T07:44:01.519Z",
+    "id": "69b7af09c73fed5b45637131"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fe",
+    "word": "Electromagnetic Induction",
+    "explanation": "The production of electromotive force or voltage across a conductor in a changing magnetic field.",
+    "createdAt": "2026-03-16T07:19:37.391Z",
+    "updatedAt": "2026-03-16T07:44:01.520Z",
+    "id": "69b7af09c73fed5b45637133"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fe",
+    "word": "Solenoid",
+    "explanation": "A coil of wire designed to create a strong magnetic field when carrying an electric current.",
+    "createdAt": "2026-03-16T07:19:37.391Z",
+    "updatedAt": "2026-03-16T07:44:01.521Z",
+    "id": "69b7af09c73fed5b45637135"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fe",
+    "word": "Faraday's Law",
+    "explanation": "States that a changing magnetic flux induces an electromotive force (EMF) in a coil.",
+    "createdAt": "2026-03-16T07:19:37.392Z",
+    "updatedAt": "2026-03-16T07:44:01.521Z",
+    "id": "69b7af09c73fed5b45637137"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fe",
+    "word": "Fleming's Left Hand Rule",
+    "explanation": "Used to find the direction of force on a current-carrying wire in a magnetic field.",
+    "createdAt": "2026-03-16T07:19:37.393Z",
+    "updatedAt": "2026-03-16T07:44:01.522Z",
+    "id": "69b7af09c73fed5b45637139"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fe",
+    "word": "Fleming's Right Hand Rule",
+    "explanation": "Used to find the direction of induced current in a conductor moving in a magnetic field.",
+    "createdAt": "2026-03-16T07:19:37.393Z",
+    "updatedAt": "2026-03-16T07:44:01.523Z",
+    "id": "69b7af09c73fed5b4563713b"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fe",
+    "word": "Electric Motor",
+    "explanation": "A device that converts electrical energy into mechanical energy.",
+    "createdAt": "2026-03-16T07:19:37.394Z",
+    "updatedAt": "2026-03-16T07:44:01.524Z",
+    "id": "69b7af09c73fed5b4563713d"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b2221fe",
+    "word": "Generator",
+    "explanation": "A device that converts mechanical energy into electrical energy.",
+    "createdAt": "2026-03-16T07:19:37.394Z",
+    "updatedAt": "2026-03-16T07:44:01.525Z",
+    "id": "69b7af09c73fed5b4563713f"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b222200",
+    "word": "Ores",
+    "explanation": "Natural rocks or minerals from which a metal can be extracted profitably.",
+    "createdAt": "2026-03-16T07:19:37.395Z",
+    "updatedAt": "2026-03-16T07:44:01.526Z",
+    "id": "69b7af09c73fed5b45637141"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b222200",
+    "word": "Minerals",
+    "explanation": "Naturally occurring inorganic substances with a definite chemical composition.",
+    "createdAt": "2026-03-16T07:19:37.396Z",
+    "updatedAt": "2026-03-16T07:44:01.527Z",
+    "id": "69b7af09c73fed5b45637143"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b222200",
+    "word": "Roasting",
+    "explanation": "Heating of ore strongly in presence of excess air below its melting point.",
+    "createdAt": "2026-03-16T07:19:37.396Z",
+    "updatedAt": "2026-03-16T07:44:01.528Z",
+    "id": "69b7af09c73fed5b45637145"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b222200",
+    "word": "Calcination",
+    "explanation": "Heating of ore strongly in absence of air to expel water or carbon dioxide.",
+    "createdAt": "2026-03-16T07:19:37.397Z",
+    "updatedAt": "2026-03-16T07:44:01.529Z",
+    "id": "69b7af09c73fed5b45637147"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b222200",
+    "word": "Smelting",
+    "explanation": "The extraction of metal from its ore by a process involving heating and melting with fluxes.",
+    "createdAt": "2026-03-16T07:19:37.398Z",
+    "updatedAt": "2026-03-16T07:44:01.529Z",
+    "id": "69b7af09c73fed5b45637149"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b222200",
+    "word": "Refining",
+    "explanation": "The process of purifying an impure metal to remove gangue and other minerals.",
+    "createdAt": "2026-03-16T07:19:37.398Z",
+    "updatedAt": "2026-03-16T07:44:01.530Z",
+    "id": "69b7af09c73fed5b4563714b"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b222200",
+    "word": "Gangue",
+    "explanation": "The clayey, sandy, or earthy impurities associated with an ore.",
+    "createdAt": "2026-03-16T07:19:37.399Z",
+    "updatedAt": "2026-03-16T07:44:01.531Z",
+    "id": "69b7af09c73fed5b4563714d"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b222200",
+    "word": "Froth Floatation",
+    "explanation": "A method used to separate sulphide ores from gangs using froth or foam.",
+    "createdAt": "2026-03-16T07:19:37.399Z",
+    "updatedAt": "2026-03-16T07:44:01.531Z",
+    "id": "69b7af09c73fed5b4563714f"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b222202",
+    "word": "Catenation",
+    "explanation": "The unique ability of carbon to form long chains or rings by bonding with itself.",
+    "createdAt": "2026-03-16T07:19:37.400Z",
+    "updatedAt": "2026-03-16T07:44:01.532Z",
+    "id": "69b7af09c73fed5b45637151"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b222202",
+    "word": "Tetravalency",
+    "explanation": "Carbon has four valence electrons, allowing it to form bonds with up to four other atoms.",
+    "createdAt": "2026-03-16T07:19:37.401Z",
+    "updatedAt": "2026-03-16T07:44:01.532Z",
+    "id": "69b7af09c73fed5b45637153"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b222202",
+    "word": "Allotropes",
+    "explanation": "Different crystalline Forms of the same element, like diamond and graphite for Carbon.",
+    "createdAt": "2026-03-16T07:19:37.401Z",
+    "updatedAt": "2026-03-16T07:44:01.533Z",
+    "id": "69b7af09c73fed5b45637155"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b222202",
+    "word": "Hydrocarbons",
+    "explanation": "Organic compounds consisting entirely of hydrogen and carbon atoms.",
+    "createdAt": "2026-03-16T07:19:37.402Z",
+    "updatedAt": "2026-03-16T07:44:01.534Z",
+    "id": "69b7af09c73fed5b45637157"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b222202",
+    "word": "Alkanes",
+    "explanation": "Saturated hydrocarbons with only single bonds between carbon atoms.",
+    "createdAt": "2026-03-16T07:19:37.402Z",
+    "updatedAt": "2026-03-16T07:44:01.534Z",
+    "id": "69b7af09c73fed5b45637159"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b222202",
+    "word": "Alkenes",
+    "explanation": "Unsaturated hydrocarbons containing at least one double bond between carbon atoms.",
+    "createdAt": "2026-03-16T07:19:37.403Z",
+    "updatedAt": "2026-03-16T07:44:01.535Z",
+    "id": "69b7af09c73fed5b4563715b"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b222202",
+    "word": "Functional Groups",
+    "explanation": "Specific groups of atoms within molecules that govern their chemical behavior.",
+    "createdAt": "2026-03-16T07:19:37.403Z",
+    "updatedAt": "2026-03-16T07:44:01.535Z",
+    "id": "69b7af09c73fed5b4563715d"
+  },
+  {
+    "chapter_id": "69b7adba550bbdfe7b222202",
+    "word": "Saponification",
+    "explanation": "The chemical reaction of making soap by boiling fats or oils with an alkali.",
+    "createdAt": "2026-03-16T07:19:37.404Z",
+    "updatedAt": "2026-03-16T07:44:01.536Z",
+    "id": "69b7af09c73fed5b4563715f"
+  },
+  {
+    "chapter_id": "69b8e5f9013e8c448e1db678",
+    "word": "Phocomelia",
+    "explanation": "A rare birth defect characterized by severe malformation of the limbs, which Nick Vujicic was born with.",
+    "createdAt": "2026-03-17T05:26:19.261Z",
+    "updatedAt": "2026-03-17T05:26:19.261Z",
+    "id": "69b8e5fb013e8c448e1db705"
+  },
+  {
+    "chapter_id": "69b8e5f9013e8c448e1db678",
+    "word": "Evangelical",
+    "explanation": "Relating to a Christian group emphasizing the authority of the Bible and personal conversion.",
+    "createdAt": "2026-03-17T05:26:19.263Z",
+    "updatedAt": "2026-03-17T05:26:19.263Z",
+    "id": "69b8e5fb013e8c448e1db707"
+  },
+  {
+    "chapter_id": "69b8e5f9013e8c448e1db678",
+    "word": "Resilience",
+    "explanation": "The capacity to recover quickly from difficulties; toughness.",
+    "createdAt": "2026-03-17T05:26:19.264Z",
+    "updatedAt": "2026-03-17T05:26:19.264Z",
+    "id": "69b8e5fb013e8c448e1db709"
+  },
+  {
+    "chapter_id": "69b8e5f9013e8c448e1db67e",
+    "word": "Failure",
+    "explanation": "Lack of success; an essential stepping stone to achieving greatness as seen in the lives of famous figures.",
+    "createdAt": "2026-03-17T05:26:39.701Z",
+    "updatedAt": "2026-03-17T05:26:39.701Z",
+    "id": "69b8e60f013e8c448e1db70c"
+  },
+  {
+    "chapter_id": "69b8e5f9013e8c448e1db67e",
+    "word": "Persistence",
+    "explanation": "Firm or obstinate continuance in a course of action in spite of difficulty or opposition.",
+    "createdAt": "2026-03-17T05:26:39.705Z",
+    "updatedAt": "2026-03-17T05:26:39.705Z",
+    "id": "69b8e60f013e8c448e1db70e"
+  },
+  {
+    "chapter_id": "69b8e5f9013e8c448e1db67e",
+    "word": "Humiliated",
+    "explanation": "Made someone feel ashamed and foolish by injuring their dignity and pride.",
+    "createdAt": "2026-03-17T05:26:39.711Z",
+    "updatedAt": "2026-03-17T05:26:39.711Z",
+    "id": "69b8e60f013e8c448e1db710"
+  },
+  {
+    "chapter_id": "69b8e5f9013e8c448e1db684",
+    "word": "Perseverance",
+    "explanation": "Continued effort to do or achieve something despite difficulties, failure, or opposition.",
+    "createdAt": "2026-03-17T05:26:42.947Z",
+    "updatedAt": "2026-03-17T05:26:42.947Z",
+    "id": "69b8e612013e8c448e1db713"
+  },
+  {
+    "chapter_id": "69b8e5f9013e8c448e1db684",
+    "word": "Aspiration",
+    "explanation": "A hope or ambition of achieving something.",
+    "createdAt": "2026-03-17T05:26:42.955Z",
+    "updatedAt": "2026-03-17T05:26:42.955Z",
+    "id": "69b8e612013e8c448e1db715"
+  },
+  {
+    "chapter_id": "69b8e5f9013e8c448e1db684",
+    "word": "IIT",
+    "explanation": "Indian Institutes of Technology, prestigious engineering institutes in India.",
+    "createdAt": "2026-03-17T05:26:42.956Z",
+    "updatedAt": "2026-03-17T05:26:42.956Z",
+    "id": "69b8e612013e8c448e1db717"
+  }
+]

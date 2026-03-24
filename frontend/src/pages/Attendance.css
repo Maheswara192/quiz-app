@@ -1,0 +1,263 @@
+/* Attendance Page Styles */
+
+.atd-page {
+    padding: 2.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: 'Inter', -apple-system, sans-serif;
+    color: #2c3e50;
+    min-height: 80vh;
+}
+
+/* Header */
+.atd-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.atd-title {
+    font-size: 2.4rem;
+    color: #1a237e;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin-bottom: 0.4rem;
+}
+
+.atd-subtitle {
+    font-size: 1rem;
+    color: #5c728a;
+}
+
+.atd-input {
+    padding: 0.8rem 1.2rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 14px;
+    font-size: 1rem;
+    background: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+    transition: border-color 0.2s;
+}
+
+.atd-input:focus {
+    outline: none;
+    border-color: #3f51b5;
+}
+
+/* Tabs */
+.atd-tabs {
+    display: flex;
+    gap: 0.8rem;
+    margin-bottom: 2.5rem;
+    background: #f1f5f9;
+    padding: 0.5rem;
+    border-radius: 16px;
+    width: fit-content;
+}
+
+.atd-tab-btn {
+    padding: 0.75rem 1.6rem;
+    border-radius: 12px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #64748b;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.atd-tab-btn--active {
+    background: white;
+    color: #1a237e;
+    box-shadow: 0 4px 12px rgba(148, 163, 184, 0.12);
+}
+
+/* Grade Selector */
+.atd-grade-selector {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+    padding: 1.2rem;
+    background: #f8fafc;
+    border-radius: 16px;
+    width: fit-content;
+}
+
+.atd-label {
+    font-weight: 600;
+    color: #475569;
+}
+
+.atd-select {
+    padding: 0.75rem 1.2rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    font-size: 1rem;
+    background: white;
+    cursor: pointer;
+    color: #1e293b;
+}
+
+/* Cards & List */
+.atd-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3.5rem;
+}
+
+.atd-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 18px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid #f8fafc;
+    transition: all 0.2s ease-out;
+    cursor: pointer;
+}
+
+.atd-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 15px -3px rgba(148, 163, 184, 0.1);
+    border-color: #e2e8f0;
+}
+
+.atd-card--disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    background: #f8fafc !important;
+}
+
+.atd-card--disabled:hover {
+    transform: none;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02) !important;
+}
+
+.atd-card--absent {
+    border-color: #fecaca;
+    background: #fff1f2;
+}
+
+.atd-card--absent:hover {
+    border-color: #f87171;
+}
+
+.atd-card-badge {
+    display: inline-block;
+    color: #64748b;
+    font-size: 0.8rem;
+    font-weight: 500;
+    background: #f1f5f9;
+    padding: 0.2rem 0.6rem;
+    border-radius: 6px;
+    margin-bottom: 0.4rem;
+}
+
+.atd-card--absent .atd-card-badge {
+    background: #ffe4e6;
+    color: #be123c;
+}
+
+.atd-card-name {
+    font-size: 1.1rem;
+    display: block;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+/* Toggle Button status */
+.atd-toggle-btn {
+    padding: 0.5rem 0.9rem;
+    border-radius: 12px;
+    border: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+    pointer-events: none; /* Card handles the click toggling fully */
+    transition: background-color 0.2s;
+}
+
+.atd-toggle-btn--present {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.atd-toggle-btn--absent {
+    background: #fecaca;
+    color: #991b1b;
+}
+
+/* Placeholders & Alerts */
+.atd-placeholder {
+    text-align: center;
+    padding: 4rem;
+    color: #64748b;
+    font-size: 1.1rem;
+    background: #f8fafc;
+    border-radius: 20px;
+    border: 2px dashed #e2e8f0;
+}
+
+.atd-alert {
+    padding: 1rem;
+    border-radius: 14px;
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+}
+
+.atd-alert--success {
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+}
+
+.atd-alert--error {
+    background: #ffe4e6;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+/* Footer & Submissions */
+.atd-footer {
+    position: sticky;
+    bottom: 2rem;
+    background: white;
+    padding: 1.2rem;
+    border-radius: 20px;
+    box-shadow: 0 -4px 12px rgba(0,0,0,0.04), 0 10px 15px -3px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 2rem;
+    border: 1px solid #f1f5f9;
+}
+
+.atd-submit-btn {
+    background: linear-gradient(135deg, #1a237e, #3949ab);
+    color: white;
+    padding: 0.9rem 2.5rem;
+    border-radius: 14px;
+    border: none;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.atd-submit-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(57, 73, 171, 0.3);
+}
+
+.atd-submit-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    background: #94a3b8;
+}
